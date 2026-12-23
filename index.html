@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Cannabis Science &amp; Cultivation Digest — Weekly Peer-Reviewed Podcast</title>
+  <meta name="description" content="Peer-reviewed agronomy, photobiology, genetics, extraction science, and commercial biosecurity — distilled every Sunday into crisp data-driven briefings for licensed commercial growers, breeders, extractors, and researchers. Hosted by Alex &amp; Maya."/>
+  <link rel="alternate" type="application/rss+xml" title="Cannabis Science &amp; Cultivation Digest" href="/feed.xml"/>
+  <style>
+    :root {
+      --bg: #F7F5F0;
+      --surface: #FFFFFF;
+      --tint: #EFECE4;
+      --border: #D8E0DB;
+      --ink: #132A21;
+      --muted: #4B5E56;
+      --emerald: #157A54;
+      --emerald-soft: #E4F3EC;
+      --ochre: #B86B11;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      background-image:
+        linear-gradient(to right, rgba(21,122,84,0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(21,122,84,0.05) 1px, transparent 1px);
+      background-size: 56px 56px;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Liberation Sans", sans-serif;
+      line-height: 1.55;
+      padding-bottom: 64px;
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, "Liberation Mono", Menlo, monospace; }
+    .topbar { height: 6px; background: var(--emerald); }
+    .container { max-width: 1020px; margin: 0 auto; padding: 40px 24px 0; }
+    .hero {
+      display: grid; grid-template-columns: 220px 1fr; gap: 36px; align-items: center;
+      background: var(--surface); border: 1.5px solid var(--border); border-radius: 20px;
+      padding: 32px; box-shadow: 0 12px 32px rgba(19,42,33,0.06); margin-bottom: 36px;
+    }
+    .cover {
+      width: 220px; height: 220px; border-radius: 14px; border: 1.5px solid var(--border);
+      display: block; object-fit: cover; box-shadow: 0 8px 22px rgba(19,42,33,0.12);
+    }
+    .eyebrow {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: var(--emerald-soft); border: 1.5px solid var(--emerald); color: var(--emerald);
+      font-size: 12px; font-weight: 700; letter-spacing: 0.12em; margin-bottom: 12px;
+    }
+    h1 { font-size: 38px; line-height: 1.08; letter-spacing: -0.025em; margin-bottom: 12px; }
+    h1 span { color: var(--emerald); }
+    .lead { font-family: Georgia, "Bitstream Charter", serif; font-size: 17px; color: var(--muted); margin-bottom: 18px; }
+    .rss-box {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 8px 10px 8px 14px;
+      margin-bottom: 14px;
+    }
+    .rss-box input {
+      flex: 1; min-width: 240px; border: none; background: transparent; color: var(--ink);
+      font-size: 13px; font-weight: 600; outline: none;
+    }
+    .btn {
+      cursor: pointer; border: none; border-radius: 8px; padding: 9px 15px;
+      background: var(--ink); color: #F7F5F0; font-size: 12px; font-weight: 700;
+      letter-spacing: 0.06em; text-decoration: none; display: inline-flex; align-items: center;
+    }
+    .btn.emerald { background: var(--emerald); color: #FFFFFF; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .section-lbl {
+      font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);
+      margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border);
+    }
+    .ep-card {
+      background: var(--surface); border: 1.5px solid var(--border); border-top: 5px solid var(--emerald);
+      border-radius: 16px; padding: 28px; margin-bottom: 24px;
+      box-shadow: 0 8px 24px rgba(19,42,33,0.05);
+    }
+    .ep-meta {
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center;
+      font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 10px;
+    }
+    .badge-ep {
+      padding: 4px 10px; border-radius: 6px; background: var(--emerald-soft); color: var(--emerald);
+    }
+    .ep-card h2 { font-size: 24px; line-height: 1.24; letter-spacing: -0.015em; margin-bottom: 16px; }
+    audio { width: 100%; margin-bottom: 14px; border-radius: 8px; }
+    .ep-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .pill-link {
+      padding: 7px 13px; border-radius: 8px; border: 1.5px solid var(--border); background: var(--bg);
+      color: var(--ink); text-decoration: none; font-size: 13px; font-weight: 600;
+    }
+    .pill-link.primary { background: var(--emerald-soft); border-color: var(--emerald); color: var(--emerald); }
+    .notes {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px;
+    }
+    .notes summary {
+      cursor: pointer; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: var(--emerald);
+      list-style: none;
+    }
+    .notes-body { margin-top: 14px; font-size: 14.5px; color: var(--ink); }
+    .notes-body p { margin-bottom: 8px; word-break: break-word; }
+    .notes-body h3 {
+      margin: 16px 0 8px; font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--emerald);
+    }
+    .notes-body a { color: var(--emerald); text-decoration: underline; }
+    .notes-body ul { margin: 8px 0 12px 20px; }
+    .notes-body li { margin-bottom: 5px; word-break: break-word; }
+    footer {
+      margin-top: 40px; text-align: center; font-size: 13px; color: var(--muted);
+    }
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; text-align: center; padding: 24px; }
+      .cover { margin: 0 auto; width: 190px; height: 190px; }
+      .btn-row { justify-content: center; }
+      h1 { font-size: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar"></div>
+  <main class="container">
+    <section class="hero">
+      <img class="cover" src="/cover-3000x3000.jpg" alt="Cannabis Science &amp; Cultivation Digest cover artwork"/>
+      <div>
+        <div class="eyebrow mono">WEEKLY PEER-REVIEWED PODCAST · NEW EPISODES SUNDAYS</div>
+        <h1>Cannabis Science &amp; Cultivation <span>Digest</span></h1>
+        <p class="lead">Peer-reviewed agronomy, photobiology, genetics, extraction science, and commercial biosecurity — distilled every Sunday into crisp data-driven briefings for licensed commercial growers, breeders, extractors, and researchers. Hosted by Alex &amp; Maya.</p>
+        <div class="rss-box">
+          <span class="mono" style="font-size:11px;font-weight:700;color:var(--emerald);">RSS</span>
+          <input class="mono" id="rssUrl" type="text" readonly value="https://cannabis-science-digest.pages.dev/feed.xml"/>
+          <button class="btn emerald mono" type="button" onclick="copyRss()">COPY FEED</button>
+        </div>
+        <div class="btn-row">
+          <a class="btn mono" href="/feed.xml">VIEW FEED.XML</a>
+          <a class="btn emerald mono" href="https://www.youtube.com/@cultivationsciencedigest" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a>
+        </div>
+      </div>
+    </section>
+    <div class="section-lbl mono">EPISODES (2)</div>
+    
+        <article class="ep-card" id="ep-2026-12-22">
+          <div class="ep-meta mono">
+            <span class="badge-ep">DECEMBER 22, 2026</span>
+            <span>DURATION · 00:30:26</span>
+            <span>AUDIO · 5.5 MB M4A</span>
+          </div>
+          <h2>Ep. 2 — Substrates vs. Feed Strength, Mass-Balance Fertigation, Morning-Loaded Veg LEDs &amp; HLVd Co-Infection</h2>
+          <audio controls preload="none" src="/episodes/2026-12-22.m4a"></audio>
+          <div class="ep-actions">
+            <a class="pill-link primary" href="/episodes/2026-12-22.m4a" download>Download M4A</a>
+          </div>
+          <details class="notes" open>
+            <summary class="mono">SHOW NOTES, CHAPTERS &amp; PEER-REVIEWED SOURCES</summary>
+            <div class="notes-body">
+              <p>In this 30-minute deep dive, Alex and Maya unpack five peer-reviewed cannabis studies and the new December 11, 2026 U.S. federal hemp and viable-seed rule—translating the experimental methods and exact numbers into practical commercial cultivation protocols.</p>
+<ul><li><strong>Substrates vs. Fixed Fertigation (Kuklina et al., Agronomy):</strong> Under a fixed drip schedule, growing medium drove 61% of dry flower yield variance vs. just 2% for N-P-K feed strength. A 1:1 coir/expanded-clay blend (58.1 g/plant) matched pure coir (53.0 g/plant), while pure expanded clay collapsed to 13.6 g/plant.</li><li><strong>Transpiration-Driven Mass-Balance Fertigation (Powell &amp; Bauerle, Frontiers in Plant Science):</strong> Under a static flowering recipe, late-flower leachate flipped from heavy drawdown to +101–109 mg/L N and +195 mg/L K enrichment as transpiration slowed. Organ biomass-weighted models predicted replenishment within &lt;10–13% APD.</li><li><strong>Morning-Loaded Veg Lighting (Perotti et al., Frontiers in Plant Science):</strong> At the exact same DLI, shifting veg PPFD to 700 µmol before 14:00 and 500 µmol after 14:00 boosted dry biomass +16%, energy use efficiency +15%, and nutrient use efficiency +16% (+70% leaf area index)—but cutting total DLI by 17% cost 38% dry biomass.</li><li><strong>UPOV Visual Phenotyping vs. Lab Chemistry (Kim et al., Plants):</strong> Visual purple flower scores strongly tracked total monomeric anthocyanins (ρ = 0.884), but none of the 27 UPOV descriptors reliably predicted neutral CBD or individual C3G/C3R anthocyanins after FDR correction.</li><li><strong>HLVd Amplifies Fungal Disease Pressure (Punja, Canadian Journal of Plant Pathology):</strong> HLVd-infected plants showed genotype-specific heightened susceptibility to Fusarium oxysporum root/stem/bud rot and Golovinomyces ambrosiae powdery mildew—including in cultivars like 'Pink Kush' often viewed as HLVd-tolerant.</li><li><strong>Revised U.S. Federal Hemp &amp; Viable-Seed Rule (P.L. 119-37 / 119-103):</strong> Effective December 11, 2026, federal hemp law applies a 0.3% total THC (including THCA) standard, caps finished cannabinoid containers at 0.4 mg total THC, and excludes viable seeds from &gt;0.3% total THC parent plants from the federal hemp exemption.</li></ul>
+<h3>Chapters</h3>
+<p>00:00 Intro &amp; Episode Roadmap</p>
+<p>01:15 Substrates vs. Feed Strength (Kuklina et al., Agronomy)</p>
+<p>07:11 Mass-Balance Flowering Fertigation (Powell &amp; Bauerle)</p>
+<p>12:46 Morning-Loaded Veg LEDs (Perotti et al.)</p>
+<p>19:03 UPOV Visual Phenotyping vs. Lab Chemistry (Kim et al.)</p>
+<p>22:30 HLVd Amplifies Fusarium &amp; Powdery Mildew (Punja)</p>
+<p>25:10 Dec 11 U.S. Federal Hemp &amp; Viable-Seed Rule + Wrap-Up</p>
+<h3>Peer-Reviewed Studies &amp; Sources</h3>
+<p>1. Kuklina et al. (2026) — Growing Medium Under Fixed Fertigation — Agronomy 16(23), 2429 (Published Dec 1, 2026)</p>
+<p><a href="https://www.mdpi.com/2073-4395/16/23/2429" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/2073-4395/16/23/2429</a></p>
+<p>2. Powell &amp; Bauerle (2026) — Transpiration-Driven Mass-Balance Fertigation — Frontiers in Plant Science, Vol. 17 (Published Oct 11, 2026)</p>
+<p><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955837/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955837/full</a></p>
+<p>3. Perotti et al. (2026) — Dynamic Veg Light &amp; Nutrition — Frontiers in Plant Science, Vol. 17 (Accepted Nov 5, 2026)</p>
+<p><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1983537/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1983537/full</a></p>
+<p>4. Kim et al. (2026) — UPOV Phenotyping vs. Biochemical Profiling — Plants 15(24), 4047 (Published Dec 19, 2026)</p>
+<p><a href="https://www.mdpi.com/2223-7747/15/24/4047" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/2223-7747/15/24/4047</a></p>
+<p>5. Punja (2026) — HLVd, Fusarium &amp; Powdery Mildew — Canadian Journal of Plant Pathology 48(5), pp. 469–483</p>
+<p><a href="https://www.tandfonline.com/doi/full/10.1080/07060661.2026.2649769" target="_blank" rel="noopener noreferrer">https://www.tandfonline.com/doi/full/10.1080/07060661.2026.2649769</a></p>
+<p>6. HFGA Regulatory Breakdown — Dec 11, 2026 Federal Hemp Definition</p>
+<p><a href="https://hfga.io/en/news/federal-hemp-definition-december-2026-fiber-grain-growers/" target="_blank" rel="noopener noreferrer">https://hfga.io/en/news/federal-hemp-definition-december-2026-fiber-grain-growers/</a></p>
+<p>7. Cannoptikum — US Viable Cannabis Seed Rule Analysis (Dec 11, 2026)</p>
+<p><a href="https://cannoptikum.com/en/blog/cannabis-legalization-decriminalization/us-cannabis-seeds-new-hemp-rule" target="_blank" rel="noopener noreferrer">https://cannoptikum.com/en/blog/cannabis-legalization-decriminalization/us-cannabis-seeds-new-hemp-rule</a></p>
+<p>Disclaimer: Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for licensed commercial and academic audiences.</p>
+            </div>
+          </details>
+        </article>
+        <article class="ep-card" id="ep-2026-12-18">
+          <div class="ep-meta mono">
+            <span class="badge-ep">DECEMBER 18, 2026</span>
+            <span>DURATION · 00:12:30</span>
+            <span>AUDIO · 11.4 MB MP3</span>
+          </div>
+          <h2>6 New Cannabis Grow Studies: Dynamic LED Dimming (+66% Cola), Night Leaks &amp; HLVd Benchmarks</h2>
+          <audio controls preload="none" src="/episodes/2026-12-18.mp3"></audio>
+          <div class="ep-actions">
+            <a class="pill-link primary" href="/episodes/2026-12-18.mp3" download>Download MP3</a>
+            <a class="pill-link" href="/transcripts/2026-12-18.txt">Full Transcript (.txt)</a><a class="pill-link" href="/transcripts/2026-12-18.srt">Subtitles (.srt)</a>
+          </div>
+          <details class="notes" open>
+            <summary class="mono">SHOW NOTES, CHAPTERS &amp; PEER-REVIEWED SOURCES</summary>
+            <div class="notes-body">
+              <p>Welcome back to the Cannabis Science &amp; Cultivation Digest (Week of December 18, 2026) — your weekly commercial briefing on peer-reviewed agronomy, photobiology, genetics, extraction science, and biosecurity. Hosted by Alex &amp; Maya.</p>
+<p>In this issue, we break down six December 2026 releases with animated charts, exact quantitative findings, and floor-ready SOPs:</p>
+<ul><li>Dynamic PAR compensation in Mediterranean greenhouses (-7.8% electricity, +22.5% EUE, +66% primary cola dry weight)</li><li>Peak night-break circadian sensitivity (Hours 7–9 of the 12-hour dark cycle)</li><li>39 B-locus haplogroups &amp; seedling-stage molecular markers for CBG-dominant breeding</li><li>Matching biomass grind size to extraction platform (SC-CO₂ 1.6–4.8 mm, Ethanol 2.0–6.4 mm, Hydrocarbon minimal grind)</li><li>Commercial HLVd biosecurity benchmarks (7 days wet / 4 weeks dry, 2–3 wk root PCR, why alcohol does NOT kill HLVd)</li><li>Cultivar-specific seedling salinity ceilings (0% greenhouse emergence ≥300 mM NaCl)</li></ul>
+<h3>Chapters</h3>
+<p>00:00 Intro &amp; Episode Overview</p>
+<p>00:38 Dynamic PAR Compensation (Perotti et al., 2026)</p>
+<p>02:49 Night-Break Light Sensitivity (Eckels &amp; Bugbee, 2026)</p>
+<p>04:46 CBG-Dominant B-Locus Markers (Stack et al., 2026)</p>
+<p>06:37 Biomass Prep for Extraction (Mota et al., 2026)</p>
+<p>08:37 HLVd Biosecurity Benchmarks (UIC CRI Briefs, 2026)</p>
+<p>11:07 Seedling Salinity Ceilings (Karaca et al., 2026)</p>
+<p>12:21 Wrap-Up, Sources &amp; Next Episode</p>
+<h3>Peer-Reviewed Studies &amp; Sources</h3>
+<p>1. Perotti et al. — Dynamic PAR Compensation — Frontiers in Plant Science, Vol. 17 (Accepted Dec 13, 2026)</p>
+<p><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2033497/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2033497/full</a></p>
+<p>2. Eckels &amp; Bugbee — Peak Night-Break Sensitivity — Frontiers in Plant Science, Vol. 17 (Published Dec 10, 2026)</p>
+<p><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1953821/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1953821/full</a></p>
+<p>3. Stack et al. — CBG-Dominant B-Locus Markers — Plant Physiology, Vol. 202, Issue 4 (Typeset Dec 9, 2026)</p>
+<p><a href="https://academic.oup.com/plphys/advance-article/doi/10.1093/plphys/kiag870/9103402" target="_blank" rel="noopener noreferrer">https://academic.oup.com/plphys/advance-article/doi/10.1093/plphys/kiag870/9103402</a></p>
+<p>4. Mota et al. — Biomass Prep &amp; Extraction Methods — Molecules 31(24), 4671 (Published Dec 18, 2026)</p>
+<p><a href="https://www.mdpi.com/1420-3049/31/24/4671" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/1420-3049/31/24/4671</a></p>
+<p>5. Gaudino &amp; Sansone — HLVd Commercial Biosecurity Briefs — UIC Cannabis Research Institute (Dec 2026)</p>
+<p><a href="https://research.uic.edu/wp-content/uploads/sites/232/2026/12/02-2026.12.08-HLVd-part-2.pdf?v=1796841843" target="_blank" rel="noopener noreferrer">https://research.uic.edu/wp-content/uploads/sites/232/2026/12/02-2026.12.08-HLVd-part-2.pdf?v=1796841843</a></p>
+<ul><li>Part 5 — Tool Hygiene &amp; Plant Spacing: <a href="https://research.uic.edu/wp-content/uploads/sites/232/2026/12/05-2026.012.09-Stopping-the-spread.pdf?v=1796845268" target="_blank" rel="noopener noreferrer">https://research.uic.edu/wp-content/uploads/sites/232/2026/12/05-2026.012.09-Stopping-the-spread.pdf?v=1796845268</a></li><li>Part 6 — Genetic Recovery &amp; Tissue Culture: <a href="https://research.uic.edu/wp-content/uploads/sites/232/2026/12/06-2026.12.08-Bouncing-back.pdf?v=1796843740" target="_blank" rel="noopener noreferrer">https://research.uic.edu/wp-content/uploads/sites/232/2026/12/06-2026.12.08-Bouncing-back.pdf?v=1796843740</a></li></ul>
+<p>6. Karaca et al. — Germination &amp; Emergence Salinity Ceilings — TURJAF, Vol. 14, No. 12, pp. 3604–3610 (Published Dec 15, 2026)</p>
+<p><a href="https://agrifoodscience.com/index.php/TURJAF/article/view/9344" target="_blank" rel="noopener noreferrer">https://agrifoodscience.com/index.php/TURJAF/article/view/9344</a></p>
+<p>Disclaimer: Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for licensed commercial and academic audiences.</p>
+            </div>
+          </details>
+        </article>
+    <footer>
+      <p>Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for educational and licensed commercial audiences.</p>
+      <p class="mono" style="margin-top:8px;">© 2026 Cannabis Science &amp; Cultivation Digest · Hosted by Alex &amp; Maya</p>
+    </footer>
+  </main>
+  <script>
+    function copyRss() {
+      const el = document.getElementById('rssUrl');
+      el.select();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(el.value);
+      } else {
+        document.execCommand('copy');
+      }
+      const btn = event.target;
+      const old = btn.textContent;
+      btn.textContent = 'COPIED ✓';
+      setTimeout(() => btn.textContent = old, 1800);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Cannabis Science &amp; Cultivation Digest</title>
+    <link>https://cannabis-science-digest.pages.dev/</link>
+    <description><![CDATA[Peer-reviewed agronomy, photobiology, genetics, extraction science, and commercial biosecurity — distilled every Sunday into crisp data-driven briefings for licensed commercial growers, breeders, extractors, and researchers. Hosted by Alex & Maya. Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for educational and licensed commercial audiences.]]></description>
+    <language>en-us</language>
+    <copyright>© 2026 Cannabis Science &amp; Cultivation Digest</copyright>
+    <lastBuildDate>Wed, 23 Dec 2026 09:57:00 -0800</lastBuildDate>
+    <atom:link href="https://cannabis-science-digest.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:type>episodic</itunes:type>
+    <itunes:author>Alex &amp; Maya · Cannabis Science &amp; Cultivation Digest</itunes:author>
+    <itunes:summary>Peer-reviewed agronomy, photobiology, genetics, extraction science, and commercial biosecurity — distilled every Sunday into crisp data-driven briefings for licensed commercial growers, breeders, extractors, and researchers. Hosted by Alex &amp; Maya.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Cannabis Science &amp; Cultivation Digest</itunes:name>
+      <itunes:email>cscdweekly@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cannabis-science-digest.pages.dev/cover-3000x3000.jpg"/>
+    <image>
+      <url>https://cannabis-science-digest.pages.dev/cover-3000x3000.jpg</url>
+      <title>Cannabis Science &amp; Cultivation Digest</title>
+      <link>https://cannabis-science-digest.pages.dev/</link>
+    </image>
+    <itunes:category text="Science">
+      <itunes:category text="Life Sciences"/>
+    </itunes:category>
+    <item>
+      <title>Ep. 2 — Substrates vs. Feed Strength, Mass-Balance Fertigation, Morning-Loaded Veg LEDs &amp; HLVd Co-Infection</title>
+      <guid isPermaLink="false">cscd-episode-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 00:43:00 -0800</pubDate>
+      <link>https://cannabis-science-digest.pages.dev/#ep-2026-12-22</link>
+      <description><![CDATA[In this 30-minute deep dive, Alex and Maya unpack five peer-reviewed cannabis studies and the new December 11, 2026 U.S. federal hemp and viable-seed rule—translating the experimental methods and exact numbers into practical commercial cultivation protocols.
+
+Topics & Key Takeaways:
+• Substrates vs. Fixed Fertigation (Kuklina et al., Agronomy): Under a fixed drip schedule, growing medium drove 61% of dry flower yield variance vs. just 2% for N-P-K feed strength. A 1:1 coir/expanded-clay blend (58.1 g/plant) matched pure coir (53.0 g/plant), while pure expanded clay collapsed to 13.6 g/plant.
+• Transpiration-Driven Mass-Balance Fertigation (Powell & Bauerle, Frontiers in Plant Science): Under a static flowering recipe, late-flower leachate flipped from heavy drawdown to +101–109 mg/L N and +195 mg/L K enrichment as transpiration slowed. Organ biomass-weighted models predicted replenishment within <10–13% APD.
+• Morning-Loaded Veg Lighting (Perotti et al., Frontiers in Plant Science): At the exact same DLI, shifting veg PPFD to 700 µmol before 14:00 and 500 µmol after 14:00 boosted dry biomass +16%, energy use efficiency +15%, and nutrient use efficiency +16% (+70% leaf area index)—but cutting total DLI by 17% cost 38% dry biomass.
+• UPOV Visual Phenotyping vs. Lab Chemistry (Kim et al., Plants): Visual purple flower scores strongly tracked total monomeric anthocyanins (ρ = 0.884), but none of the 27 UPOV descriptors reliably predicted neutral CBD or individual C3G/C3R anthocyanins after FDR correction.
+• HLVd Amplifies Fungal Disease Pressure (Punja, Canadian Journal of Plant Pathology): HLVd-infected plants showed genotype-specific heightened susceptibility to Fusarium oxysporum root/stem/bud rot and Golovinomyces ambrosiae powdery mildew—including in cultivars like 'Pink Kush' often viewed as HLVd-tolerant.
+• Revised U.S. Federal Hemp & Viable-Seed Rule (P.L. 119-37 / 119-103): Effective December 11, 2026, federal hemp law applies a 0.3% total THC (including THCA) standard, caps finished cannabinoid containers at 0.4 mg total THC, and excludes viable seeds from >0.3% total THC parent plants from the federal hemp exemption.
+
+Chapters
+00:00 Intro & Episode Roadmap
+01:15 Substrates vs. Feed Strength (Kuklina et al., Agronomy)
+07:11 Mass-Balance Flowering Fertigation (Powell & Bauerle)
+12:46 Morning-Loaded Veg LEDs (Perotti et al.)
+19:03 UPOV Visual Phenotyping vs. Lab Chemistry (Kim et al.)
+22:30 HLVd Amplifies Fusarium & Powdery Mildew (Punja)
+25:10 Dec 11 U.S. Federal Hemp & Viable-Seed Rule + Wrap-Up
+
+Peer-Reviewed Studies & Sources
+1. Kuklina et al. (2026) — Growing Medium Under Fixed Fertigation — Agronomy 16(23), 2429 (Published Dec 1, 2026)
+https://www.mdpi.com/2073-4395/16/23/2429
+2. Powell & Bauerle (2026) — Transpiration-Driven Mass-Balance Fertigation — Frontiers in Plant Science, Vol. 17 (Published Oct 11, 2026)
+https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955837/full
+3. Perotti et al. (2026) — Dynamic Veg Light & Nutrition — Frontiers in Plant Science, Vol. 17 (Accepted Nov 5, 2026)
+https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1983537/full
+4. Kim et al. (2026) — UPOV Phenotyping vs. Biochemical Profiling — Plants 15(24), 4047 (Published Dec 19, 2026)
+https://www.mdpi.com/2223-7747/15/24/4047
+5. Punja (2026) — HLVd, Fusarium & Powdery Mildew — Canadian Journal of Plant Pathology 48(5), pp. 469–483
+https://www.tandfonline.com/doi/full/10.1080/07060661.2026.2649769
+6. HFGA Regulatory Breakdown — Dec 11, 2026 Federal Hemp Definition
+https://hfga.io/en/news/federal-hemp-definition-december-2026-fiber-grain-growers/
+7. Cannoptikum — US Viable Cannabis Seed Rule Analysis (Dec 11, 2026)
+https://cannoptikum.com/en/blog/cannabis-legalization-decriminalization/us-cannabis-seeds-new-hemp-rule
+
+Disclaimer: Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for licensed commercial and academic audiences.]]></description>
+      <content:encoded><![CDATA[<p>In this 30-minute deep dive, Alex and Maya unpack five peer-reviewed cannabis studies and the new December 11, 2026 U.S. federal hemp and viable-seed rule—translating the experimental methods and exact numbers into practical commercial cultivation protocols.</p>
+<ul><li><strong>Substrates vs. Fixed Fertigation (Kuklina et al., Agronomy):</strong> Under a fixed drip schedule, growing medium drove 61% of dry flower yield variance vs. just 2% for N-P-K feed strength. A 1:1 coir/expanded-clay blend (58.1 g/plant) matched pure coir (53.0 g/plant), while pure expanded clay collapsed to 13.6 g/plant.</li><li><strong>Transpiration-Driven Mass-Balance Fertigation (Powell &amp; Bauerle, Frontiers in Plant Science):</strong> Under a static flowering recipe, late-flower leachate flipped from heavy drawdown to +101–109 mg/L N and +195 mg/L K enrichment as transpiration slowed. Organ biomass-weighted models predicted replenishment within &lt;10–13% APD.</li><li><strong>Morning-Loaded Veg Lighting (Perotti et al., Frontiers in Plant Science):</strong> At the exact same DLI, shifting veg PPFD to 700 µmol before 14:00 and 500 µmol after 14:00 boosted dry biomass +16%, energy use efficiency +15%, and nutrient use efficiency +16% (+70% leaf area index)—but cutting total DLI by 17% cost 38% dry biomass.</li><li><strong>UPOV Visual Phenotyping vs. Lab Chemistry (Kim et al., Plants):</strong> Visual purple flower scores strongly tracked total monomeric anthocyanins (ρ = 0.884), but none of the 27 UPOV descriptors reliably predicted neutral CBD or individual C3G/C3R anthocyanins after FDR correction.</li><li><strong>HLVd Amplifies Fungal Disease Pressure (Punja, Canadian Journal of Plant Pathology):</strong> HLVd-infected plants showed genotype-specific heightened susceptibility to Fusarium oxysporum root/stem/bud rot and Golovinomyces ambrosiae powdery mildew—including in cultivars like 'Pink Kush' often viewed as HLVd-tolerant.</li><li><strong>Revised U.S. Federal Hemp &amp; Viable-Seed Rule (P.L. 119-37 / 119-103):</strong> Effective December 11, 2026, federal hemp law applies a 0.3% total THC (including THCA) standard, caps finished cannabinoid containers at 0.4 mg total THC, and excludes viable seeds from &gt;0.3% total THC parent plants from the federal hemp exemption.</li></ul>
+<h3>Chapters</h3>
+<p>00:00 Intro &amp; Episode Roadmap</p>
+<p>01:15 Substrates vs. Feed Strength (Kuklina et al., Agronomy)</p>
+<p>07:11 Mass-Balance Flowering Fertigation (Powell &amp; Bauerle)</p>
+<p>12:46 Morning-Loaded Veg LEDs (Perotti et al.)</p>
+<p>19:03 UPOV Visual Phenotyping vs. Lab Chemistry (Kim et al.)</p>
+<p>22:30 HLVd Amplifies Fusarium &amp; Powdery Mildew (Punja)</p>
+<p>25:10 Dec 11 U.S. Federal Hemp &amp; Viable-Seed Rule + Wrap-Up</p>
+<h3>Peer-Reviewed Studies &amp; Sources</h3>
+<p>1. Kuklina et al. (2026) — Growing Medium Under Fixed Fertigation — Agronomy 16(23), 2429 (Published Dec 1, 2026)</p>
+<p><a href="https://www.mdpi.com/2073-4395/16/23/2429" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/2073-4395/16/23/2429</a></p>
+<p>2. Powell &amp; Bauerle (2026) — Transpiration-Driven Mass-Balance Fertigation — Frontiers in Plant Science, Vol. 17 (Published Oct 11, 2026)</p>
+<p><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955837/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1955837/full</a></p>
+<p>3. Perotti et al. (2026) — Dynamic Veg Light &amp; Nutrition — Frontiers in Plant Science, Vol. 17 (Accepted Nov 5, 2026)</p>
+<p><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1983537/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1983537/full</a></p>
+<p>4. Kim et al. (2026) — UPOV Phenotyping vs. Biochemical Profiling — Plants 15(24), 4047 (Published Dec 19, 2026)</p>
+<p><a href="https://www.mdpi.com/2223-7747/15/24/4047" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/2223-7747/15/24/4047</a></p>
+<p>5. Punja (2026) — HLVd, Fusarium &amp; Powdery Mildew — Canadian Journal of Plant Pathology 48(5), pp. 469–483</p>
+<p><a href="https://www.tandfonline.com/doi/full/10.1080/07060661.2026.2649769" target="_blank" rel="noopener noreferrer">https://www.tandfonline.com/doi/full/10.1080/07060661.2026.2649769</a></p>
+<p>6. HFGA Regulatory Breakdown — Dec 11, 2026 Federal Hemp Definition</p>
+<p><a href="https://hfga.io/en/news/federal-hemp-definition-december-2026-fiber-grain-growers/" target="_blank" rel="noopener noreferrer">https://hfga.io/en/news/federal-hemp-definition-december-2026-fiber-grain-growers/</a></p>
+<p>7. Cannoptikum — US Viable Cannabis Seed Rule Analysis (Dec 11, 2026)</p>
+<p><a href="https://cannoptikum.com/en/blog/cannabis-legalization-decriminalization/us-cannabis-seeds-new-hemp-rule" target="_blank" rel="noopener noreferrer">https://cannoptikum.com/en/blog/cannabis-legalization-decriminalization/us-cannabis-seeds-new-hemp-rule</a></p>
+<p>Disclaimer: Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for licensed commercial and academic audiences.</p>]]></content:encoded>
+      <enclosure url="https://cannabis-science-digest.pages.dev/episodes/2026-12-22.m4a" length="5746731" type="audio/mp4"/>
+      <itunes:title>Ep. 2 — Substrates vs. Feed Strength, Mass-Balance Fertigation, Morning-Loaded Veg LEDs &amp; HLVd Co-Infection</itunes:title>
+      <itunes:author>Alex &amp; Maya · Cannabis Science &amp; Cultivation Digest</itunes:author>
+      <itunes:duration>00:30:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://cannabis-science-digest.pages.dev/cover-3000x3000.jpg"/>
+    </item>
+    <item>
+      <title>6 New Cannabis Grow Studies: Dynamic LED Dimming (+66% Cola), Night Leaks &amp; HLVd Benchmarks</title>
+      <guid isPermaLink="false">cscd-episode-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 -0800</pubDate>
+      <link>https://cannabis-science-digest.pages.dev/#ep-2026-12-18</link>
+      <description><![CDATA[Welcome back to the Cannabis Science & Cultivation Digest (Week of December 18, 2026) — your weekly commercial briefing on peer-reviewed agronomy, photobiology, genetics, extraction science, and biosecurity. Hosted by Alex & Maya.
+
+In this issue, we break down six December 2026 releases with animated charts, exact quantitative findings, and floor-ready SOPs:
+• Dynamic PAR compensation in Mediterranean greenhouses (-7.8% electricity, +22.5% EUE, +66% primary cola dry weight)
+• Peak night-break circadian sensitivity (Hours 7–9 of the 12-hour dark cycle)
+• 39 B-locus haplogroups & seedling-stage molecular markers for CBG-dominant breeding
+• Matching biomass grind size to extraction platform (SC-CO₂ 1.6–4.8 mm, Ethanol 2.0–6.4 mm, Hydrocarbon minimal grind)
+• Commercial HLVd biosecurity benchmarks (7 days wet / 4 weeks dry, 2–3 wk root PCR, why alcohol does NOT kill HLVd)
+• Cultivar-specific seedling salinity ceilings (0% greenhouse emergence ≥300 mM NaCl)
+
+Chapters
+00:00 Intro & Episode Overview
+00:38 Dynamic PAR Compensation (Perotti et al., 2026)
+02:49 Night-Break Light Sensitivity (Eckels & Bugbee, 2026)
+04:46 CBG-Dominant B-Locus Markers (Stack et al., 2026)
+06:37 Biomass Prep for Extraction (Mota et al., 2026)
+08:37 HLVd Biosecurity Benchmarks (UIC CRI Briefs, 2026)
+11:07 Seedling Salinity Ceilings (Karaca et al., 2026)
+12:21 Wrap-Up, Sources & Next Episode
+
+Peer-Reviewed Studies & Sources
+1. Perotti et al. — Dynamic PAR Compensation — Frontiers in Plant Science, Vol. 17 (Accepted Dec 13, 2026)
+https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2033497/full
+2. Eckels & Bugbee — Peak Night-Break Sensitivity — Frontiers in Plant Science, Vol. 17 (Published Dec 10, 2026)
+https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1953821/full
+3. Stack et al. — CBG-Dominant B-Locus Markers — Plant Physiology, Vol. 202, Issue 4 (Typeset Dec 9, 2026)
+https://academic.oup.com/plphys/advance-article/doi/10.1093/plphys/kiag870/9103402
+4. Mota et al. — Biomass Prep & Extraction Methods — Molecules 31(24), 4671 (Published Dec 18, 2026)
+https://www.mdpi.com/1420-3049/31/24/4671
+5. Gaudino & Sansone — HLVd Commercial Biosecurity Briefs — UIC Cannabis Research Institute (Dec 2026)
+https://research.uic.edu/wp-content/uploads/sites/232/2026/12/02-2026.12.08-HLVd-part-2.pdf?v=1796841843
+- Part 5 — Tool Hygiene & Plant Spacing: https://research.uic.edu/wp-content/uploads/sites/232/2026/12/05-2026.012.09-Stopping-the-spread.pdf?v=1796845268
+- Part 6 — Genetic Recovery & Tissue Culture: https://research.uic.edu/wp-content/uploads/sites/232/2026/12/06-2026.12.08-Bouncing-back.pdf?v=1796843740
+6. Karaca et al. — Germination & Emergence Salinity Ceilings — TURJAF, Vol. 14, No. 12, pp. 3604–3610 (Published Dec 15, 2026)
+https://agrifoodscience.com/index.php/TURJAF/article/view/9344
+
+Disclaimer: Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for licensed commercial and academic audiences.]]></description>
+      <content:encoded><![CDATA[<p>Welcome back to the Cannabis Science &amp; Cultivation Digest (Week of December 18, 2026) — your weekly commercial briefing on peer-reviewed agronomy, photobiology, genetics, extraction science, and biosecurity. Hosted by Alex &amp; Maya.</p>
+<p>In this issue, we break down six December 2026 releases with animated charts, exact quantitative findings, and floor-ready SOPs:</p>
+<ul><li>Dynamic PAR compensation in Mediterranean greenhouses (-7.8% electricity, +22.5% EUE, +66% primary cola dry weight)</li><li>Peak night-break circadian sensitivity (Hours 7–9 of the 12-hour dark cycle)</li><li>39 B-locus haplogroups &amp; seedling-stage molecular markers for CBG-dominant breeding</li><li>Matching biomass grind size to extraction platform (SC-CO₂ 1.6–4.8 mm, Ethanol 2.0–6.4 mm, Hydrocarbon minimal grind)</li><li>Commercial HLVd biosecurity benchmarks (7 days wet / 4 weeks dry, 2–3 wk root PCR, why alcohol does NOT kill HLVd)</li><li>Cultivar-specific seedling salinity ceilings (0% greenhouse emergence ≥300 mM NaCl)</li></ul>
+<h3>Chapters</h3>
+<p>00:00 Intro &amp; Episode Overview</p>
+<p>00:38 Dynamic PAR Compensation (Perotti et al., 2026)</p>
+<p>02:49 Night-Break Light Sensitivity (Eckels &amp; Bugbee, 2026)</p>
+<p>04:46 CBG-Dominant B-Locus Markers (Stack et al., 2026)</p>
+<p>06:37 Biomass Prep for Extraction (Mota et al., 2026)</p>
+<p>08:37 HLVd Biosecurity Benchmarks (UIC CRI Briefs, 2026)</p>
+<p>11:07 Seedling Salinity Ceilings (Karaca et al., 2026)</p>
+<p>12:21 Wrap-Up, Sources &amp; Next Episode</p>
+<h3>Peer-Reviewed Studies &amp; Sources</h3>
+<p>1. Perotti et al. — Dynamic PAR Compensation — Frontiers in Plant Science, Vol. 17 (Accepted Dec 13, 2026)</p>
+<p><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2033497/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2033497/full</a></p>
+<p>2. Eckels &amp; Bugbee — Peak Night-Break Sensitivity — Frontiers in Plant Science, Vol. 17 (Published Dec 10, 2026)</p>
+<p><a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1953821/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1953821/full</a></p>
+<p>3. Stack et al. — CBG-Dominant B-Locus Markers — Plant Physiology, Vol. 202, Issue 4 (Typeset Dec 9, 2026)</p>
+<p><a href="https://academic.oup.com/plphys/advance-article/doi/10.1093/plphys/kiag870/9103402" target="_blank" rel="noopener noreferrer">https://academic.oup.com/plphys/advance-article/doi/10.1093/plphys/kiag870/9103402</a></p>
+<p>4. Mota et al. — Biomass Prep &amp; Extraction Methods — Molecules 31(24), 4671 (Published Dec 18, 2026)</p>
+<p><a href="https://www.mdpi.com/1420-3049/31/24/4671" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/1420-3049/31/24/4671</a></p>
+<p>5. Gaudino &amp; Sansone — HLVd Commercial Biosecurity Briefs — UIC Cannabis Research Institute (Dec 2026)</p>
+<p><a href="https://research.uic.edu/wp-content/uploads/sites/232/2026/12/02-2026.12.08-HLVd-part-2.pdf?v=1796841843" target="_blank" rel="noopener noreferrer">https://research.uic.edu/wp-content/uploads/sites/232/2026/12/02-2026.12.08-HLVd-part-2.pdf?v=1796841843</a></p>
+<ul><li>Part 5 — Tool Hygiene &amp; Plant Spacing: <a href="https://research.uic.edu/wp-content/uploads/sites/232/2026/12/05-2026.012.09-Stopping-the-spread.pdf?v=1796845268" target="_blank" rel="noopener noreferrer">https://research.uic.edu/wp-content/uploads/sites/232/2026/12/05-2026.012.09-Stopping-the-spread.pdf?v=1796845268</a></li><li>Part 6 — Genetic Recovery &amp; Tissue Culture: <a href="https://research.uic.edu/wp-content/uploads/sites/232/2026/12/06-2026.12.08-Bouncing-back.pdf?v=1796843740" target="_blank" rel="noopener noreferrer">https://research.uic.edu/wp-content/uploads/sites/232/2026/12/06-2026.12.08-Bouncing-back.pdf?v=1796843740</a></li></ul>
+<p>6. Karaca et al. — Germination &amp; Emergence Salinity Ceilings — TURJAF, Vol. 14, No. 12, pp. 3604–3610 (Published Dec 15, 2026)</p>
+<p><a href="https://agrifoodscience.com/index.php/TURJAF/article/view/9344" target="_blank" rel="noopener noreferrer">https://agrifoodscience.com/index.php/TURJAF/article/view/9344</a></p>
+<p>Disclaimer: Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for licensed commercial and academic audiences.</p>]]></content:encoded>
+      <enclosure url="https://cannabis-science-digest.pages.dev/episodes/2026-12-18.mp3" length="11999143" type="audio/mpeg"/>
+      <itunes:title>6 New Cannabis Grow Studies: Dynamic LED Dimming (+66% Cola), Night Leaks &amp; HLVd Benchmarks</itunes:title>
+      <itunes:author>Alex &amp; Maya · Cannabis Science &amp; Cultivation Digest</itunes:author>
+      <itunes:duration>00:12:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://cannabis-science-digest.pages.dev/cover-3000x3000.jpg"/>
+      <podcast:transcript url="https://cannabis-science-digest.pages.dev/transcripts/2026-12-18.srt" type="application/x-subrip" language="en-us"/>
+    </item>
+  </channel>
+</rss>
