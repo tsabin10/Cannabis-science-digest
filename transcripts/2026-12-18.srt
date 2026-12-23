@@ -1,0 +1,1057 @@
+1
+00:00:03,000 --> 00:00:06,680
+Welcome back to the Cannabis
+Science and Cultivation Digest,
+
+2
+00:00:06,720 --> 00:00:11,000
+your weekly briefing on peer-reviewed
+agronomy, photobiology, genetics,
+
+3
+00:00:11,040 --> 00:00:14,420
+and practical research
+for commercial growers.
+
+4
+00:00:14,460 --> 00:00:17,020
+It is Friday, December
+18th, 2026. I am Alex.
+
+5
+00:00:17,100 --> 00:00:18,260
+And I am Maya.
+
+6
+00:00:18,300 --> 00:00:21,400
+We have a genuinely strong
+week of papers to dig into:
+
+7
+00:00:21,440 --> 00:00:25,500
+six releases spanning dynamic
+LED dimming in greenhouses,
+
+8
+00:00:25,540 --> 00:00:29,920
+night-break light leaks, new molecular
+markers for CBG-dominant breeding,
+
+9
+00:00:29,960 --> 00:00:31,740
+pre-extraction biomass prep,
+
+10
+00:00:31,780 --> 00:00:35,440
+commercial biosecurity thresholds
+for Hop Latent Viroid,
+
+11
+00:00:35,480 --> 00:00:37,740
+and early-stage salinity limits.
+
+12
+00:00:37,820 --> 00:00:40,560
+Let us jump straight into
+lighting and photobiology,
+
+13
+00:00:40,600 --> 00:00:45,220
+because electricity is still the single
+biggest variable operating cost for most
+
+14
+00:00:45,260 --> 00:00:48,440
+controlled-environment
+facilities. On December 13th,
+
+15
+00:00:48,480 --> 00:00:52,340
+Frontiers in Plant Science accepted a
+study from researchers at the University
+
+16
+00:00:52,380 --> 00:00:56,300
+of Bologna and Nova Era SARL evaluating
+dynamic PAR compensation in
+
+17
+00:00:56,340 --> 00:00:57,980
+Mediterranean greenhouses.
+
+18
+00:00:58,060 --> 00:01:00,100
+And the setup here is really clean.
+
+19
+00:01:00,140 --> 00:01:05,300
+They grew the Cannabis sativa chemovar
+'Peach,' which is a Chemotype III
+
+20
+00:01:05,340 --> 00:01:09,920
+cultivar, across a full 65-day flowering
+cycle with three treatments.
+
+21
+00:01:09,960 --> 00:01:14,020
+One was a control with sunlight
+only, no supplemental lighting.
+
+22
+00:01:14,060 --> 00:01:18,740
+The second was static supplemental LED
+lighting, fixed at 700 µmol/m²/s.
+
+23
+00:01:18,780 --> 00:01:21,920
+And the third was dynamic
+PAR compensation,
+
+24
+00:01:21,960 --> 00:01:26,900
+meaning a canopy-level sensor continuously
+measured incoming solar radiation and
+
+25
+00:01:26,940 --> 00:01:31,820
+dimmed the LEDs in real time to hold that
+exact 700 µmol/m²/s target.
+
+26
+00:01:31,900 --> 00:01:35,760
+Here is what matters for
+a facility's power bill.
+
+27
+00:01:35,800 --> 00:01:37,500
+Over the 65-day cycle,
+
+28
+00:01:37,540 --> 00:01:42,800
+dynamic compensation reduced the total
+light integral by 184 mol/m² and cut
+
+29
+00:01:42,840 --> 00:01:49,020
+electricity consumption by 7.8%, about
+27.7 kWh/m², compared to static lighting.
+
+30
+00:01:49,060 --> 00:01:53,580
+That worked out to a 22.5%
+improvement in energy use efficiency.
+
+31
+00:01:53,660 --> 00:01:58,460
+And normally, when you trim electricity,
+growers worry about giving up yield.
+
+32
+00:01:58,500 --> 00:02:00,240
+That did not happen here.
+
+33
+00:02:00,280 --> 00:02:04,760
+There was no statistically significant
+drop in plant height, stem diameter,
+
+34
+00:02:04,800 --> 00:02:08,080
+canopy area, total biomass, gas exchange,
+
+35
+00:02:08,120 --> 00:02:11,500
+or trichome density between
+the static and dynamic rooms.
+
+36
+00:02:11,540 --> 00:02:12,700
+Even more interesting,
+
+37
+00:02:12,740 --> 00:02:17,980
+primary cola inflorescence dry weight
+actually came in 66% higher under dynamic
+
+38
+00:02:18,020 --> 00:02:20,640
+PAR compensation than
+under static lighting,
+
+39
+00:02:20,680 --> 00:02:23,520
+and 320% higher than the unlit control.
+
+40
+00:02:23,600 --> 00:02:27,760
+That was the only harvested fraction that
+differed significantly across all
+
+41
+00:02:27,800 --> 00:02:28,540
+three treatments.
+
+42
+00:02:28,580 --> 00:02:33,060
+The obvious caveat is that the authors
+noted cannabinoid-yield effects still
+
+43
+00:02:33,100 --> 00:02:34,580
+need to be quantified directly,
+
+44
+00:02:34,620 --> 00:02:38,120
+and this was a single Chemotype III
+cultivar in a Mediterranean climate.
+
+45
+00:02:38,160 --> 00:02:38,940
+Still,
+
+46
+00:02:38,980 --> 00:02:42,960
+for greenhouse and hybrid operators
+running fixed-output LEDs through sunny
+
+47
+00:02:43,000 --> 00:02:43,740
+afternoons,
+
+48
+00:02:43,780 --> 00:02:47,040
+tying fixtures to canopy PAR sensors and
+automated dimming is a clear,
+
+49
+00:02:47,080 --> 00:02:49,020
+evidence-backed efficiency play.
+
+50
+00:02:49,100 --> 00:02:50,620
+Staying with photobiology,
+
+51
+00:02:50,660 --> 00:02:54,880
+the second paper this week is straight
+from Madigan Eckels and Bruce Bugbee at
+
+52
+00:02:54,920 --> 00:02:59,460
+Utah State University, published December
+10th in Frontiers in Plant Science.
+
+53
+00:02:59,500 --> 00:03:03,340
+And if you have ever worried about
+an exit sign, a controller LED,
+
+54
+00:03:03,380 --> 00:03:06,360
+or someone briefly opening a
+flower room door at night,
+
+55
+00:03:06,400 --> 00:03:09,180
+this one puts hard timing
+numbers on that risk.
+
+56
+00:03:09,260 --> 00:03:13,860
+They exposed four photoperiod-sensitive
+cannabis cultivars to brief red
+
+57
+00:03:13,900 --> 00:03:17,000
+night-break lighting, just 1.67 µmol/m²/s,
+
+58
+00:03:17,040 --> 00:03:21,140
+applied once per 12-hour dark
+period for either 8 or 15 minutes.
+
+59
+00:03:21,180 --> 00:03:26,040
+That corresponds to actual night-light
+integrals (aNLI) of 800 or 1,500
+
+60
+00:03:26,080 --> 00:03:26,860
+µmol/m²/night.
+
+61
+00:03:26,940 --> 00:03:29,000
+That is a tiny burst of light,
+
+62
+00:03:29,040 --> 00:03:32,640
+and yet it delayed or
+outright prevented flowering,
+
+63
+00:03:32,680 --> 00:03:36,820
+slowed inflorescence expansion, and
+increased terminal height:
+
+64
+00:03:36,860 --> 00:03:38,800
+classic stretch and stall.
+
+65
+00:03:38,840 --> 00:03:42,200
+The critical finding is when
+that sensitivity peaks.
+
+66
+00:03:42,240 --> 00:03:45,620
+Maximum sensitivity,
+which they call NBmax,
+
+67
+00:03:45,660 --> 00:03:50,720
+occurred during hours 7 through 9 of the
+12-hour scotoperiod for cultivars with
+
+68
+00:03:50,760 --> 00:03:54,360
+critical day lengths
+between 12.5 and 13 hours.
+
+69
+00:03:54,440 --> 00:03:57,700
+Outside that window, or at lower
+night-light integrals,
+
+70
+00:03:57,740 --> 00:04:00,780
+the same exposure disrupted
+flowering far less.
+
+71
+00:04:00,820 --> 00:04:04,140
+To make this usable for growers
+and facility engineers,
+
+72
+00:04:04,180 --> 00:04:09,040
+Eckels and Bugbee built a temporal photon
+weighting model called the effective
+
+73
+00:04:09,080 --> 00:04:10,740
+night-light integral, eNLI,
+
+74
+00:04:10,780 --> 00:04:15,420
+which weights light-leak exposure by where
+it falls on the plant's circadian
+
+75
+00:04:15,460 --> 00:04:16,170
+curve.
+
+76
+00:04:16,210 --> 00:04:18,840
+It is currently undergoing
+independent validation.
+
+77
+00:04:18,920 --> 00:04:22,560
+The practical takeaway on the
+floor is straightforward.
+
+78
+00:04:22,600 --> 00:04:26,160
+Zero light leaks across the whole dark
+cycle is always the goal,
+
+79
+00:04:26,200 --> 00:04:28,580
+especially with indicator
+LEDs and door seals.
+
+80
+00:04:28,620 --> 00:04:33,260
+But operationally, hours 7 to 9 of
+lights-off are the absolute red zone.
+
+81
+00:04:33,300 --> 00:04:37,620
+If a technician needs to enter a room or a
+power transfer blinks lights,
+
+82
+00:04:37,660 --> 00:04:42,180
+scheduling maintenance outside that
+middle-to-late dark window cuts the
+
+83
+00:04:42,220 --> 00:04:46,420
+physiological risk of revegging, stretch,
+or stalled floral development.
+
+84
+00:04:46,500 --> 00:04:49,020
+Moving from the light
+spectrum to the genome,
+
+85
+00:04:49,060 --> 00:04:53,920
+we have a standout breeding paper in Plant
+Physiology from Larry Smart's group
+
+86
+00:04:53,960 --> 00:04:55,780
+at Cornell University,
+typeset December 9th.
+
+87
+00:04:55,820 --> 00:05:00,200
+The title is 'Complementation of
+independent mutations resulting in
+
+88
+00:05:00,240 --> 00:05:04,340
+CBG-dominant Cannabis sativa L.,' and it
+gives breeders much sharper tools for
+
+89
+00:05:04,380 --> 00:05:06,500
+managing the cannabinoid pathway.
+
+90
+00:05:06,580 --> 00:05:08,700
+Let us break down why this matters.
+
+91
+00:05:08,740 --> 00:05:10,760
+Cannabigerolic acid, CBGA,
+
+92
+00:05:10,800 --> 00:05:15,460
+is the common precursor that oxidocyclase
+enzymes convert into THCA, CBDA,
+
+93
+00:05:15,500 --> 00:05:16,280
+and CBCA.
+
+94
+00:05:16,320 --> 00:05:18,660
+When you disrupt those downstream enzymes,
+
+95
+00:05:18,700 --> 00:05:22,700
+CBGA builds up and you get a
+Chemotype IV, or CBG-dominant plant.
+
+96
+00:05:22,740 --> 00:05:27,280
+Historically, CBG dominance has been
+treated as a recessive trait,
+
+97
+00:05:27,320 --> 00:05:32,120
+and breeders often had to grow plants all
+the way into late flower just to run
+
+98
+00:05:32,160 --> 00:05:35,000
+potency assays and confirm the chemotype.
+
+99
+00:05:35,080 --> 00:05:39,180
+Smart's team characterized the exact
+haplotype architecture around four
+
+100
+00:05:39,220 --> 00:05:41,120
+independent CBG-dominant mutations,
+
+101
+00:05:41,160 --> 00:05:45,720
+including a structural variant with a
+complete deletion of the CBDAS gene.
+
+102
+00:05:45,760 --> 00:05:49,980
+Then they compared those regions against
+more than 150 publicly available
+
+103
+00:05:50,020 --> 00:05:52,480
+Cannabis sativa genome assemblies,
+
+104
+00:05:52,520 --> 00:05:56,220
+mapping out 39 structurally distinct
+haplogroups at the B-locus.
+
+105
+00:05:56,300 --> 00:05:58,300
+And they did not stop at sequencing.
+
+106
+00:05:58,340 --> 00:06:02,220
+They generated and characterized over 30
+complementation populations,
+
+107
+00:06:02,260 --> 00:06:05,760
+crossing those mutated haplogroups with
+each other and with functional
+
+108
+00:06:05,800 --> 00:06:09,460
+haplogroups to verify how each combination
+behaves in actual cannabinoid
+
+109
+00:06:09,500 --> 00:06:11,060
+profiles. Best of all,
+
+110
+00:06:11,100 --> 00:06:15,180
+they developed high-throughput molecular
+markers to assay directly for each
+
+111
+00:06:15,220 --> 00:06:16,200
+mutated haplogroup.
+
+112
+00:06:16,280 --> 00:06:18,580
+For commercial breeding
+programs and seed producers,
+
+113
+00:06:18,620 --> 00:06:22,980
+that shifts selection from late-flower
+chemistry back to seedling-stage
+
+114
+00:06:23,020 --> 00:06:23,730
+genetics.
+
+115
+00:06:23,770 --> 00:06:25,180
+You can screen hundreds
+of seedlings early,
+
+116
+00:06:25,220 --> 00:06:29,380
+avoid wasting canopy space and lighting on
+plants that will not hit your target
+
+117
+00:06:29,420 --> 00:06:30,240
+chemotype,
+
+118
+00:06:30,280 --> 00:06:34,160
+and deliberately complement or stack
+B-locus alleles when developing custom
+
+119
+00:06:34,200 --> 00:06:36,800
+CBG-dominant or compliant
+minor-cannabinoid cultivars.
+
+120
+00:06:36,880 --> 00:06:40,180
+Now let us jump to post-harvest
+and extraction science,
+
+121
+00:06:40,220 --> 00:06:43,680
+because a major review just
+dropped today, December 18th,
+
+122
+00:06:43,720 --> 00:06:45,140
+in the journal Molecules,
+
+123
+00:06:45,180 --> 00:06:48,520
+from researchers at the
+University of Porto and Paralab.
+
+124
+00:06:48,560 --> 00:06:53,520
+It is an integrated processing workflow
+connecting raw biomass prep all the way
+
+125
+00:06:53,560 --> 00:06:56,260
+through extraction,
+winterization, purification,
+
+126
+00:06:56,300 --> 00:06:58,420
+and analytical quality control.
+
+127
+00:06:58,500 --> 00:07:03,060
+Most processing SOPs treat drying and
+grinding as generic prep work before the
+
+128
+00:07:03,100 --> 00:07:04,860
+extraction team takes over.
+
+129
+00:07:04,900 --> 00:07:10,080
+What this review lays out is how tightly
+those physical steps govern downstream
+
+130
+00:07:10,120 --> 00:07:10,960
+yield, selectivity,
+
+131
+00:07:11,000 --> 00:07:15,560
+and cleanup costs—because cannabinoids are
+lipophilic and heat-sensitive,
+
+132
+00:07:15,600 --> 00:07:17,080
+terpenes are highly volatile,
+
+133
+00:07:17,120 --> 00:07:21,000
+and flavonoids sit in a completely
+different polarity band.
+
+134
+00:07:21,080 --> 00:07:25,080
+The particle-size benchmarks are
+especially practical for commercial labs
+
+135
+00:07:25,120 --> 00:07:27,000
+and vertically integrated cultivators.
+
+136
+00:07:27,040 --> 00:07:29,080
+If you grind biomass too finely,
+
+137
+00:07:29,120 --> 00:07:32,940
+you rupture plant cell walls and
+co-extract unwanted chlorophyll and waxes,
+
+138
+00:07:32,980 --> 00:07:37,100
+which makes winterization and purification
+way heavier and more expensive.
+
+139
+00:07:37,140 --> 00:07:37,900
+Instead,
+
+140
+00:07:37,940 --> 00:07:41,700
+the authors recommend matching grind size
+directly to your solvent system.
+
+141
+00:07:41,780 --> 00:07:45,640
+For supercritical SC-CO₂
+extraction, target 1.6 to 4.8 mm.
+
+142
+00:07:45,680 --> 00:07:50,300
+That gives you efficient surface area
+without causing bed channeling,
+
+143
+00:07:50,340 --> 00:07:55,460
+where compacted fine powder forces the CO₂
+along shortcut paths and leaves
+
+144
+00:07:55,500 --> 00:07:56,460
+biomass unextracted.
+
+145
+00:07:56,500 --> 00:07:58,260
+For ethanol extraction,
+
+146
+00:07:58,300 --> 00:08:03,460
+target 2.0 to 6.4 mm to balance the
+solvent-to-feed ratio while minimizing
+
+147
+00:08:03,500 --> 00:08:04,780
+unwanted co-extracts.
+
+148
+00:08:04,860 --> 00:08:09,220
+And for hydrocarbon extraction—butane or
+propane—they recommend minimal
+
+149
+00:08:09,260 --> 00:08:10,300
+grinding,
+
+150
+00:08:10,340 --> 00:08:15,280
+so you keep the glandular trichome
+structures intact and avoid smearing resin
+
+151
+00:08:15,320 --> 00:08:16,640
+or pulling green pigment.
+
+152
+00:08:16,680 --> 00:08:21,520
+Coupled with controlled drying endpoints
+to limit enzymatic and microbial
+
+153
+00:08:21,560 --> 00:08:26,000
+degradation without flashing off
+monoterpenes, the takeaway is simple:
+
+154
+00:08:26,040 --> 00:08:29,760
+if a facility sends biomass
+to multiple extraction lines,
+
+155
+00:08:29,800 --> 00:08:33,320
+one universal grind-and-dry
+SOP leaves money on the table.
+
+156
+00:08:33,360 --> 00:08:36,620
+Split your prep specs
+by extraction platform.
+
+157
+00:08:36,700 --> 00:08:40,960
+Our final two items hit right in the root
+zone and the propagation bench,
+
+158
+00:08:41,000 --> 00:08:44,760
+starting with updated commercial
+biosecurity benchmarks for Hop Latent
+
+159
+00:08:44,800 --> 00:08:45,880
+Viroid, or HLVd,
+
+160
+00:08:45,920 --> 00:08:50,240
+from the Cannabis Research Institute at
+the University of Illinois Chicago
+
+161
+00:08:50,280 --> 00:08:51,620
+(UIC). This December,
+
+162
+00:08:51,660 --> 00:08:56,300
+Director Reggie Gaudino and Senior Program
+Manager Christina Sansone published a
+
+163
+00:08:56,340 --> 00:08:59,620
+series of research briefs pulling
+together transmission, sanitation,
+
+164
+00:08:59,660 --> 00:09:03,320
+and recovery numbers specifically
+for commercial operators.
+
+165
+00:09:03,400 --> 00:09:08,300
+And the persistence numbers are a wake-up
+call if any crew is still treating
+
+166
+00:09:08,340 --> 00:09:09,440
+sanitation casually.
+
+167
+00:09:09,480 --> 00:09:13,540
+HLVd survives up to 7 days in
+wet plant sap on surfaces,
+
+168
+00:09:13,580 --> 00:09:16,480
+and up to 4 weeks in dried
+leaves and root debris.
+
+169
+00:09:16,520 --> 00:09:20,680
+On top of mechanical transfer through
+shears, blades, gloves,
+
+170
+00:09:20,720 --> 00:09:22,200
+and plants rubbing together,
+
+171
+00:09:22,240 --> 00:09:26,600
+research confirms it sheds from infected
+roots into shared runoff and
+
+172
+00:09:26,640 --> 00:09:28,620
+recirculating hydroponic lines,
+
+173
+00:09:28,660 --> 00:09:32,280
+and can also pass through
+infected pollen and seeds.
+
+174
+00:09:32,360 --> 00:09:37,400
+Financially, the briefs point out how
+brutal an undetected outbreak is.
+
+175
+00:09:37,440 --> 00:09:42,080
+When HLVd triggers dudding in flower,
+yields can drop 30 to 70%,
+
+176
+00:09:42,120 --> 00:09:44,620
+and cannabinoid synthesis
+can fall 50 to 70%.
+
+177
+00:09:44,660 --> 00:09:50,180
+If flower drops below retail potency
+thresholds and has to be diverted to
+
+178
+00:09:50,220 --> 00:09:52,680
+extraction at a 70 to 85% price discount,
+
+179
+00:09:52,720 --> 00:09:57,830
+fixed overhead stays the same while
+per-harvest revenue can collapse by 57 to
+
+180
+00:09:57,870 --> 00:09:58,620
+98%.
+
+181
+00:09:58,700 --> 00:10:02,260
+Two operational protocols
+stand out from the UIC briefs.
+
+182
+00:10:02,300 --> 00:10:03,880
+First, testing timing:
+
+183
+00:10:03,920 --> 00:10:07,640
+HLVd accumulates fastest and most
+consistently in root tissue,
+
+184
+00:10:07,680 --> 00:10:10,580
+where PCR can detect it
+within 2 to 3 weeks,
+
+185
+00:10:10,620 --> 00:10:12,780
+compared to 4 to 6 weeks in foliage.
+
+186
+00:10:12,820 --> 00:10:15,340
+So if you are only sampling
+fan leaves in veg,
+
+187
+00:10:15,380 --> 00:10:20,440
+you are running blind for weeks while
+clones keep leaving the mother room.
+
+188
+00:10:20,520 --> 00:10:22,280
+Second, tool hygiene.
+
+189
+00:10:22,320 --> 00:10:24,300
+Rubbing alcohol does not kill HLVd.
+
+190
+00:10:24,340 --> 00:10:29,640
+You need a fresh 10 to 20% bleach
+solution—and at least 20% bleach with a
+
+191
+00:10:29,680 --> 00:10:34,240
+full 60-second soak for tools—or a
+specialized virucide like Virkon.
+
+192
+00:10:34,280 --> 00:10:39,860
+Pair that with changing gloves between
+rows or individual mother plants,
+
+193
+00:10:39,900 --> 00:10:43,640
+and spacing plants so branches
+do not rub in fan airflow.
+
+194
+00:10:43,720 --> 00:10:46,580
+And what if a prize mother
+line is already infected?
+
+195
+00:10:46,620 --> 00:10:50,680
+You cannot cure a full-grown plant, but
+meristem-tip tissue culture,
+
+196
+00:10:50,720 --> 00:10:54,200
+often paired with heat or cold
+therapy, can reset the genetics.
+
+197
+00:10:54,240 --> 00:10:56,720
+Just plan realistically:
+depending on genotype,
+
+198
+00:10:56,760 --> 00:10:58,980
+clean recovery rates average roughly 40%,
+
+199
+00:10:59,020 --> 00:11:03,620
+which is why many large facilities now run
+annual prophylactic tissue-culture
+
+200
+00:11:03,660 --> 00:11:07,000
+refreshes on core cultivars rather
+than waiting for an outbreak.
+
+201
+00:11:07,080 --> 00:11:08,040
+Rounding out the week,
+
+202
+00:11:08,080 --> 00:11:13,080
+we have a December 15th study in the
+Turkish Journal of Agriculture - Food
+
+203
+00:11:13,120 --> 00:11:14,800
+Science and Technology (TURJAF),
+
+204
+00:11:14,840 --> 00:11:19,460
+testing salinity thresholds during
+germination and early emergence across two
+
+205
+00:11:19,500 --> 00:11:22,920
+Cannabis sativa cultivars,
+Narlısaray and Futura-75.
+
+206
+00:11:22,960 --> 00:11:27,560
+They ran sodium chloride concentrations
+from 0 all the way up to 500 mM NaCl in
+
+207
+00:11:27,600 --> 00:11:31,040
+both climate-chamber petri
+dishes and greenhouse trays.
+
+208
+00:11:31,120 --> 00:11:34,420
+As expected, early seedlings are
+remarkably sensitive,
+
+209
+00:11:34,460 --> 00:11:37,700
+and cultivar genetics
+made a clear difference.
+
+210
+00:11:37,740 --> 00:11:42,500
+In petri dishes, germination stopped
+completely at 400 and 500 mM NaCl.
+
+211
+00:11:42,540 --> 00:11:46,560
+In greenhouse trays, emergence hit
+zero at 300 mM NaCl and above.
+
+212
+00:11:46,600 --> 00:11:51,440
+Where emergence did occur, higher salinity
+steadily dragged down shoot length,
+
+213
+00:11:51,480 --> 00:11:53,340
+shoot fresh and dry weight,
+
+214
+00:11:53,380 --> 00:11:58,120
+and root weight—and Futura-75 proved
+significantly more salt-sensitive than
+
+215
+00:11:58,160 --> 00:11:58,920
+Narlısaray.
+
+216
+00:11:59,000 --> 00:12:03,280
+For commercial propagators running
+coco, rockwool, or peat plugs,
+
+217
+00:12:03,320 --> 00:12:05,080
+the lesson is straightforward:
+
+218
+00:12:05,120 --> 00:12:08,940
+keep baseline EC low during
+germination and early emergence,
+
+219
+00:12:08,980 --> 00:12:11,200
+test your source water
+and pre-charge levels,
+
+220
+00:12:11,240 --> 00:12:16,080
+and avoid ramping up aggressive
+fertigation until roots are actively
+
+221
+00:12:16,120 --> 00:12:20,780
+established—especially when rotating in
+unfamiliar or salt-sensitive genetics.
+
+222
+00:12:20,860 --> 00:12:25,897
+That wraps up this week's Cannabis Science
+and Cultivation Digest for December 18th,
+
+223
+00:12:25,937 --> 00:12:26,290
+2026.
+
+224
+00:12:26,760 --> 00:12:30,774
+Thanks for listening. We will be back next
+Friday night around 9 PM Pacific with the
+
+225
+00:12:30,814 --> 00:12:32,870
+latest research for commercial growers.
