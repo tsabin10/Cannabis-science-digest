@@ -1,0 +1,83 @@
+Cannabis Science & Cultivation Digest — Episode 2026-12-18
+Hosts: Alex & Maya
+Runtime: 12:45
+
+=== [00:00] Intro & Episode Overview ===
+
+[00:03] ALEX: Welcome back to the Cannabis Science and Cultivation Digest, your weekly briefing on peer-reviewed agronomy, photobiology, genetics, and practical research for commercial growers. It is Friday, December 18th, 2026. I am Alex.
+
+[00:17] MAYA: And I am Maya. We have a genuinely strong week of papers to dig into: six releases spanning dynamic LED dimming in greenhouses, night-break light leaks, new molecular markers for CBG-dominant breeding, pre-extraction biomass prep, commercial biosecurity thresholds for Hop Latent Viroid, and early-stage salinity limits.
+
+=== [00:38] Dynamic PAR Compensation (Perotti et al., 2026) ===
+
+[00:38] ALEX: Let us jump straight into lighting and photobiology, because electricity is still the single biggest variable operating cost for most controlled-environment facilities. On December 13th, Frontiers in Plant Science accepted a study from researchers at the University of Bologna and Nova Era SARL evaluating dynamic PAR compensation in Mediterranean greenhouses.
+
+[00:58] MAYA: And the setup here is really clean. They grew the Cannabis sativa chemovar 'Peach,' which is a Chemotype III cultivar, across a full 65-day flowering cycle with three treatments. One was a control with sunlight only, no supplemental lighting. The second was static supplemental LED lighting, fixed at 700 µmol/m²/s. And the third was dynamic PAR compensation, meaning a canopy-level sensor continuously measured incoming solar radiation and dimmed the LEDs in real time to hold that exact 700 µmol/m²/s target.
+
+[01:32] ALEX: Here is what matters for a facility's power bill. Over the 65-day cycle, dynamic compensation reduced the total light integral by 184 mol/m² and cut electricity consumption by 7.8%, about 27.7 kWh/m², compared to static lighting. That worked out to a 22.5% improvement in energy use efficiency.
+
+[01:54] MAYA: And normally, when you trim electricity, growers worry about giving up yield. That did not happen here. There was no statistically significant drop in plant height, stem diameter, canopy area, total biomass, gas exchange, or trichome density between the static and dynamic rooms. Even more interesting, primary cola inflorescence dry weight actually came in 66% higher under dynamic PAR compensation than under static lighting, and 320% higher than the unlit control.
+
+[02:24] ALEX: That was the only harvested fraction that differed significantly across all three treatments. The obvious caveat is that the authors noted cannabinoid-yield effects still need to be quantified directly, and this was a single Chemotype III cultivar in a Mediterranean climate. Still, for greenhouse and hybrid operators running fixed-output LEDs through sunny afternoons, tying fixtures to canopy PAR sensors and automated dimming is a clear, evidence-backed efficiency play.
+
+=== [02:49] Night-Break Light Sensitivity (Eckels & Bugbee, 2026) ===
+
+[02:49] MAYA: Staying with photobiology, the second paper this week is straight from Madigan Eckels and Bruce Bugbee at Utah State University, published December 10th in Frontiers in Plant Science. And if you have ever worried about an exit sign, a controller LED, or someone briefly opening a flower room door at night, this one puts hard timing numbers on that risk.
+
+[03:09] ALEX: They exposed four photoperiod-sensitive cannabis cultivars to brief red night-break lighting, just 1.67 µmol/m²/s, applied once per 12-hour dark period for either 8 or 15 minutes. That corresponds to actual night-light integrals (aNLI) of 800 or 1,500 µmol/m²/night.
+
+[03:27] MAYA: That is a tiny burst of light, and yet it delayed or outright prevented flowering, slowed inflorescence expansion, and increased terminal height: classic stretch and stall. The critical finding is when that sensitivity peaks. Maximum sensitivity, which they call NBmax, occurred during hours 7 through 9 of the 12-hour scotoperiod for cultivars with critical day lengths between 12.5 and 13 hours.
+
+[03:54] ALEX: Outside that window, or at lower night-light integrals, the same exposure disrupted flowering far less. To make this usable for growers and facility engineers, Eckels and Bugbee built a temporal photon weighting model called the effective night-light integral, eNLI, which weights light-leak exposure by where it falls on the plant's circadian curve. It is currently undergoing independent validation.
+
+[04:19] MAYA: The practical takeaway on the floor is straightforward. Zero light leaks across the whole dark cycle is always the goal, especially with indicator LEDs and door seals. But operationally, hours 7 to 9 of lights-off are the absolute red zone. If a technician needs to enter a room or a power transfer blinks lights, scheduling maintenance outside that middle-to-late dark window cuts the physiological risk of revegging, stretch, or stalled floral development.
+
+=== [04:46] CBG-Dominant B-Locus Markers (Stack et al., 2026) ===
+
+[04:46] ALEX: Moving from the light spectrum to the genome, we have a standout breeding paper in Plant Physiology from Larry Smart's group at Cornell University, typeset December 9th. The title is 'Complementation of independent mutations resulting in CBG-dominant Cannabis sativa L.,' and it gives breeders much sharper tools for managing the cannabinoid pathway.
+
+[05:07] MAYA: Let us break down why this matters. Cannabigerolic acid, CBGA, is the common precursor that oxidocyclase enzymes convert into THCA, CBDA, and CBCA. When you disrupt those downstream enzymes, CBGA builds up and you get a Chemotype IV, or CBG-dominant plant. Historically, CBG dominance has been treated as a recessive trait, and breeders often had to grow plants all the way into late flower just to run potency assays and confirm the chemotype.
+
+[05:35] ALEX: Smart's team characterized the exact haplotype architecture around four independent CBG-dominant mutations, including a structural variant with a complete deletion of the CBDAS gene. Then they compared those regions against more than 150 publicly available Cannabis sativa genome assemblies, mapping out 39 structurally distinct haplogroups at the B-locus.
+
+[05:56] MAYA: And they did not stop at sequencing. They generated and characterized over 30 complementation populations, crossing those mutated haplogroups with each other and with functional haplogroups to verify how each combination behaves in actual cannabinoid profiles. Best of all, they developed high-throughput molecular markers to assay directly for each mutated haplogroup.
+
+[06:16] ALEX: For commercial breeding programs and seed producers, that shifts selection from late-flower chemistry back to seedling-stage genetics. You can screen hundreds of seedlings early, avoid wasting canopy space and lighting on plants that will not hit your target chemotype, and deliberately complement or stack B-locus alleles when developing custom CBG-dominant or compliant minor-cannabinoid cultivars.
+
+=== [06:37] Biomass Prep for Extraction (Mota et al., 2026) ===
+
+[06:37] MAYA: Now let us jump to post-harvest and extraction science, because a major review just dropped today, December 18th, in the journal Molecules, from researchers at the University of Porto and Paralab. It is an integrated processing workflow connecting raw biomass prep all the way through extraction, winterization, purification, and analytical quality control.
+
+[06:58] ALEX: Most processing SOPs treat drying and grinding as generic prep work before the extraction team takes over. What this review lays out is how tightly those physical steps govern downstream yield, selectivity, and cleanup costs—because cannabinoids are lipophilic and heat-sensitive, terpenes are highly volatile, and flavonoids sit in a completely different polarity band.
+
+[07:21] MAYA: The particle-size benchmarks are especially practical for commercial labs and vertically integrated cultivators. If you grind biomass too finely, you rupture plant cell walls and co-extract unwanted chlorophyll and waxes, which makes winterization and purification way heavier and more expensive. Instead, the authors recommend matching grind size directly to your solvent system.
+
+[07:42] ALEX: For supercritical SC-CO₂ extraction, target 1.6 to 4.8 mm. That gives you efficient surface area without causing bed channeling, where compacted fine powder forces the CO₂ along shortcut paths and leaves biomass unextracted. For ethanol extraction, target 2.0 to 6.4 mm to balance the solvent-to-feed ratio while minimizing unwanted co-extracts.
+
+[08:05] MAYA: And for hydrocarbon extraction—butane or propane—they recommend minimal grinding, so you keep the glandular trichome structures intact and avoid smearing resin or pulling green pigment. Coupled with controlled drying endpoints to limit enzymatic and microbial degradation without flashing off monoterpenes, the takeaway is simple: if a facility sends biomass to multiple extraction lines, one universal grind-and-dry SOP leaves money on the table. Split your prep specs by extraction platform.
+
+=== [08:37] HLVd Biosecurity Benchmarks (UIC CRI Briefs, 2026) ===
+
+[08:37] ALEX: Our final two items hit right in the root zone and the propagation bench, starting with updated commercial biosecurity benchmarks for Hop Latent Viroid, or HLVd, from the Cannabis Research Institute at the University of Illinois Chicago (UIC). This December, Director Reggie Gaudino and Senior Program Manager Christina Sansone published a series of research briefs pulling together transmission, sanitation, and recovery numbers specifically for commercial operators.
+
+[09:03] MAYA: And the persistence numbers are a wake-up call if any crew is still treating sanitation casually. HLVd survives up to 7 days in wet plant sap on surfaces, and up to 4 weeks in dried leaves and root debris. On top of mechanical transfer through shears, blades, gloves, and plants rubbing together, research confirms it sheds from infected roots into shared runoff and recirculating hydroponic lines, and can also pass through infected pollen and seeds.
+
+[09:32] ALEX: Financially, the briefs point out how brutal an undetected outbreak is. When HLVd triggers dudding in flower, yields can drop 30 to 70%, and cannabinoid synthesis can fall 50 to 70%. If flower drops below retail potency thresholds and has to be diverted to extraction at a 70 to 85% price discount, fixed overhead stays the same while per-harvest revenue can collapse by 57 to 98%.
+
+[09:59] MAYA: Two operational protocols stand out from the UIC briefs. First, testing timing: HLVd accumulates fastest and most consistently in root tissue, where PCR can detect it within 2 to 3 weeks, compared to 4 to 6 weeks in foliage. So if you are only sampling fan leaves in veg, you are running blind for weeks while clones keep leaving the mother room.
+
+[10:21] ALEX: Second, tool hygiene. Rubbing alcohol does not kill HLVd. You need a fresh 10 to 20% bleach solution—and at least 20% bleach with a full 60-second soak for tools—or a specialized virucide like Virkon. Pair that with changing gloves between rows or individual mother plants, and spacing plants so branches do not rub in fan airflow.
+
+[10:44] MAYA: And what if a prize mother line is already infected? You cannot cure a full-grown plant, but meristem-tip tissue culture, often paired with heat or cold therapy, can reset the genetics. Just plan realistically: depending on genotype, clean recovery rates average roughly 40%, which is why many large facilities now run annual prophylactic tissue-culture refreshes on core cultivars rather than waiting for an outbreak.
+
+=== [11:07] Seedling Salinity Ceilings (Karaca et al., 2026) ===
+
+[11:07] ALEX: Rounding out the week, we have a December 15th study in the Turkish Journal of Agriculture - Food Science and Technology (TURJAF), testing salinity thresholds during germination and early emergence across two Cannabis sativa cultivars, Narlısaray and Futura-75. They ran sodium chloride concentrations from 0 all the way up to 500 mM NaCl in both climate-chamber petri dishes and greenhouse trays.
+
+[11:31] MAYA: As expected, early seedlings are remarkably sensitive, and cultivar genetics made a clear difference. In petri dishes, germination stopped completely at 400 and 500 mM NaCl. In greenhouse trays, emergence hit zero at 300 mM NaCl and above. Where emergence did occur, higher salinity steadily dragged down shoot length, shoot fresh and dry weight, and root weight—and Futura-75 proved significantly more salt-sensitive than Narlısaray.
+
+[11:59] ALEX: For commercial propagators running coco, rockwool, or peat plugs, the lesson is straightforward: keep baseline EC low during germination and early emergence, test your source water and pre-charge levels, and avoid ramping up aggressive fertigation until roots are actively established—especially when rotating in unfamiliar or salt-sensitive genetics.
+
+=== [12:21] Wrap-Up, Sources & Next Episode ===
+
+[12:21] MAYA: That wraps up this week's Cannabis Science and Cultivation Digest for December 18th, 2026. Thanks for listening. We will be back next Friday night around 9 PM Pacific with the latest research for commercial growers.
