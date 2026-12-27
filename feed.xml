@@ -10,7 +10,7 @@
     <description><![CDATA[Peer-reviewed agronomy, photobiology, genetics, extraction science, and commercial biosecurity — distilled every Sunday into crisp data-driven briefings for licensed commercial growers, breeders, extractors, and researchers. Hosted by Alex & Maya. Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for educational and licensed commercial audiences.]]></description>
     <language>en-us</language>
     <copyright>© 2026 Cannabis Science &amp; Cultivation Digest</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 09:57:00 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:45:00 -0800</lastBuildDate>
     <atom:link href="https://cannabis-science-digest.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:type>episodic</itunes:type>
     <itunes:author>Alex &amp; Maya · Cannabis Science &amp; Cultivation Digest</itunes:author>
@@ -29,6 +29,66 @@
     <itunes:category text="Science">
       <itunes:category text="Life Sciences"/>
     </itunes:category>
+         <item>
+      <title>Ep. 3 — 42-Day Cure Timing, Moderate Drought Steering, Copper Sulphate Residue Limits &amp; Thermal-Time Modeling</title>
+      <guid isPermaLink="false">cscd-episode-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 -0800</pubDate>
+      <link>https://cannabis-science-digest.pages.dev/#ep-2026-12-24</link>
+      <description><![CDATA[Alex and Maya unpack five peer-reviewed cannabis studies covering postharvest curing dynamics, controlled deficit irrigation, copper sulphate IPM residue risks, tropical growing degree day (GDD) modeling, and why cell-suspension bioreactors still cannot replace glandular trichomes.
+
+Topics & Key Takeaways
+• 42-Day Postharvest Cure Timing (Huebner et al., Plants): Across CBDA- and CBGA-dominant Fedora 17 plants, terpenes peaked on Day 13 (1.7–4.6× harvest) before declining, while chlorophyll a took until Day 30 to fall below half of harvest levels and non-saturated cannabinoids rose +65–121% DW by Day 42.
+• Less Water, Same Buds (Massuela et al., Frontiers in Plant Science): Moderate drought (drying to 20–30% container capacity without wilting) cut indoor water use with zero loss in dry flower or CBD yield, while severe drought to wilting impaired yield with no potency boost.
+• Copper Sulphate IPM vs. Heavy-Metal Compliance (Punja et al., Canadian Journal of Plant Pathology): Adding 2.5 ppm copper sulphate to hydroponic nutrient solution suppressed Pythium myriotylum root rot and oospores, but four weekly 100 ppm foliar sprays left 31–45 µg/g copper in dried buds (vs. 4–7 µg/g controls), risking compliance failure.
+• Tropical Growing Degree Days & Harvest Index (Tonini et al., Plants): Across 210 tropical field plants, pooled log-logistic models pinned half-maximal floral biomass at ~1,946 GDD; 'Doctor' achieved the highest harvest index despite similar absolute floral yield.
+• Cell-Suspension Bioreactors vs. Glandular Trichomes (Thiry et al., Frontiers in Plant Science): Media and PGR changes shifted 2,801 contigs driving cannabisin lignanamide accumulation, but zero cannabinoids were detected in undifferentiated liquid cell suspensions.
+
+Chapters
+00:00 Intro & Episode Roadmap
+01:10 42-Day Cure Dynamics: Terpenes vs. Chlorophyll (Huebner et al., Plants)
+05:58 Less Water, Same Buds: Moderate vs. Severe Drought (Massuela et al.)
+10:30 Copper Sulphate IPM & Heavy-Metal Bud Residues (Punja et al.)
+14:46 Tropical Growing Degree Days & Harvest Index (Tonini et al.)
+19:17 Cell-Suspension Bioreactors vs. Whole-Plant Trichomes (Thiry et al.) + Wrap-Up
+
+Peer-Reviewed Studies & Sources
+1. Huebner et al. (2026) — Plants (Postharvest Cannabinoid, Terpene & Chlorophyll Dynamics)
+https://www.mdpi.com/2223-7747/15/23/3724
+2. Massuela et al. (2026) — Frontiers in Plant Science (Moderate Drought Water-Saving Strategy)
+https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1930650/full
+3. Punja, Ni & Scott (2026) — Canadian Journal of Plant Pathology (Copper Sulphate vs. Pythium & Powdery Mildew)
+https://www.tandfonline.com/doi/full/10.1080/07060661.2026.2716888
+4. Tonini et al. (2026) — Plants (Thermal Time, GDD & Floral Biomass Allocation)
+https://www.mdpi.com/2223-7747/15/21/3400
+5. Thiry et al. (2026) — Frontiers in Plant Science (Cell Suspension Transcriptomics & Cannabisins)
+https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1923697/full
+
+Disclaimer: Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for licensed commercial and academic audiences.]]></description>
+      <content:encoded><![CDATA[<p>Alex and Maya unpack five peer-reviewed cannabis studies covering postharvest curing dynamics, controlled deficit irrigation, copper sulphate IPM residue risks, tropical growing degree day (GDD) modeling, and why cell-suspension bioreactors still cannot replace glandular trichomes.</p>
+<h3>Topics &amp; Key Takeaways</h3>
+<ul><li><strong>42-Day Postharvest Cure Timing (Huebner et al., Plants):</strong> Across CBDA- and CBGA-dominant Fedora 17 plants, terpenes peaked on Day 13 (1.7–4.6× harvest) before declining, while chlorophyll a took until Day 30 to fall below half of harvest levels and non-saturated cannabinoids rose +65–121% DW by Day 42.</li><li><strong>Less Water, Same Buds (Massuela et al., Frontiers in Plant Science):</strong> Moderate drought (drying to 20–30% container capacity without wilting) cut indoor water use with zero loss in dry flower or CBD yield, while severe drought to wilting impaired yield with no potency boost.</li><li><strong>Copper Sulphate IPM vs. Heavy-Metal Compliance (Punja et al., Canadian Journal of Plant Pathology):</strong> Adding 2.5 ppm copper sulphate to hydroponic nutrient solution suppressed Pythium myriotylum root rot and oospores, but four weekly 100 ppm foliar sprays left 31–45 µg/g copper in dried buds (vs. 4–7 µg/g controls), risking compliance failure.</li><li><strong>Tropical Growing Degree Days &amp; Harvest Index (Tonini et al., Plants):</strong> Across 210 tropical field plants, pooled log-logistic models pinned half-maximal floral biomass at ~1,946 GDD; &#x27;Doctor&#x27; achieved the highest harvest index despite similar absolute floral yield.</li><li><strong>Cell-Suspension Bioreactors vs. Glandular Trichomes (Thiry et al., Frontiers in Plant Science):</strong> Media and PGR changes shifted 2,801 contigs driving cannabisin lignanamide accumulation, but zero cannabinoids were detected in undifferentiated liquid cell suspensions.</li></ul>
+<h3>Chapters</h3>
+<p>00:00 Intro &amp; Episode Roadmap</p>
+<p>01:10 42-Day Cure Dynamics: Terpenes vs. Chlorophyll (Huebner et al., Plants)</p>
+<p>05:58 Less Water, Same Buds: Moderate vs. Severe Drought (Massuela et al.)</p>
+<p>10:30 Copper Sulphate IPM &amp; Heavy-Metal Bud Residues (Punja et al.)</p>
+<p>14:46 Tropical Growing Degree Days &amp; Harvest Index (Tonini et al.)</p>
+<p>19:17 Cell-Suspension Bioreactors vs. Whole-Plant Trichomes (Thiry et al.) + Wrap-Up</p>
+<h3>Peer-Reviewed Studies &amp; Sources</h3>
+<p>1. Huebner et al. (2026) — Plants: <a href="https://www.mdpi.com/2223-7747/15/23/3724" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/2223-7747/15/23/3724</a></p>
+<p>2. Massuela et al. (2026) — Frontiers in Plant Science: <a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1930650/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1930650/full</a></p>
+<p>3. Punja, Ni &amp; Scott (2026) — Canadian Journal of Plant Pathology: <a href="https://www.tandfonline.com/doi/full/10.1080/07060661.2026.2716888" target="_blank" rel="noopener noreferrer">https://www.tandfonline.com/doi/full/10.1080/07060661.2026.2716888</a></p>
+<p>4. Tonini et al. (2026) — Plants: <a href="https://www.mdpi.com/2223-7747/15/21/3400" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/2223-7747/15/21/3400</a></p>
+<p>5. Thiry et al. (2026) — Frontiers in Plant Science: <a href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1923697/full" target="_blank" rel="noopener noreferrer">https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1923697/full</a></p>
+<p>Disclaimer: Content summarizes published peer-reviewed horticultural, agricultural, and analytical research for licensed commercial and academic audiences.</p>]]></content:encoded>
+      <enclosure url="https://cannabis-science-digest.pages.dev/episodes/2026-12-24.mp3" length="23641536" type="audio/mpeg"/>
+      <itunes:title>Ep. 3 — 42-Day Cure Timing, Moderate Drought Steering, Copper Sulphate Residue Limits &amp; Thermal-Time Modeling</itunes:title>
+      <itunes:author>Alex &amp; Maya · Cannabis Science &amp; Cultivation Digest</itunes:author>
+      <itunes:duration>00:24:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://cannabis-science-digest.pages.dev/cover-3000x3000.jpg"/>
+    </item>
     <item>
       <title>Ep. 2 — Substrates vs. Feed Strength, Mass-Balance Fertigation, Morning-Loaded Veg LEDs &amp; HLVd Co-Infection</title>
       <guid isPermaLink="false">cscd-episode-2026-12-22</guid>
